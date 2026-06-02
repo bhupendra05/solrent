@@ -1,0 +1,6 @@
+[
+  {"pubkey": "Acc1...", "amount": "0", "mint": "EPjFWdd5...USDC", "lamports": 2039280},
+  {"pubkey": "Acc2...", "amount": "1500000", "mint": "So111...wSOL", "lamports": 2039280},
+  {"pubkey": "Acc3...", "amount": "0", "mint": "DeadToken1111", "lamports": 2039280},
+  {"pubkey": "Acc4...", "amount": "0", "mint": "AirdropScam22", "lamports": 2039280}
+]

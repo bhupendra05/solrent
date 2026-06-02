@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "solrent"
+version = "0.1.0"
+description = "Reclaim the SOL locked inside your empty SPL token accounts. Scans a wallet, finds closeable zero-balance accounts, shows how much SOL you can get back. Zero-dep."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "Bhupendra Tale", email = "bgurjar05.bg@gmail.com" }]
+keywords = ["solana", "spl-token", "rent", "reclaim", "web3", "blockchain", "wallet"]
+classifiers = ["Topic :: Software Development", "Programming Language :: Python :: 3"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+solrent = "solrent.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bhupendra05/solrent"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
